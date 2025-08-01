@@ -1,0 +1,10 @@
+openai
+google-generativeai
+beautifulsoup4
+playwright
+faiss-cpu
+sentence-transformers
+tqdm
+python-dotenv
+fastapi
+uvicorn

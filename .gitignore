@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+
+# Gemini or API Keys (handled via .env)
+!*.env.example   # You can commit a sample template if needed
+
+# Local database/cache/index (Faiss or pickle)
+*.faiss
+*.index
+*.bin
+*.npy
+*.pkl
+*.db
+*.cache
+
+# Logs or debug output
+*.log
+
+playwright/.cache
+playwright/.local-browsers
